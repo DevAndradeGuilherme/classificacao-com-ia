@@ -1,0 +1,12 @@
+Departamento: ALIMENTOS
+ Seção: MERCEARIA
+ Grupo: ARROZ
+ Sub-Grupo: ARROZ BRANCO
+ Grupo: FEIJAO
+ Sub-Grupo: FEIJAO CARIOCA
+Departamento: LIMPEZA
+ Seção: LIMPEZA GERAL
+ Grupo: DETERGENTES
+ Sub-Grupo: DETERGENTE LIQUIDO
+ Grupo: ACESSORIOS LIMPEZA
+ Sub-Grupo: ESPONJA
